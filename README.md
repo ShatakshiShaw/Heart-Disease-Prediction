@@ -8,6 +8,10 @@ The objective of this project is to analyze health-related data and build a Mach
 
 This project was developed to gain practical experience in data preprocessing, model training, and evaluation using Python.
 
+## Project Notebook
+
+https://colab.research.google.com/drive/1EneULApwpmUB_yUcED3fNRv8hBFE7ML6?usp=drive_link
+
 ## Features
 
 - Data preprocessing and cleaning
