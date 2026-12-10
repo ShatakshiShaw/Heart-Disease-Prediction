@@ -1,21 +1,50 @@
-# Heart-Disease-Prediction
+# Heart Disease Prediction Using Machine Learning
 
-->Heart Disease Prediction Using Machine Learning is an AI/ML-based healthcare application designed to predict the possibility of heart disease in an individual based on various medical parameters and health-related factors.
+A Machine Learning-based project that predicts the possibility of heart disease using patient health-related attributes.
 
-->The system uses machine learning algorithms to analyze patient data, such as age, gender, chest pain type, resting blood pressure, cholesterol levels, maximum heart rate, fasting blood sugar, and ECG results. Based on these inputs, the trained model predicts whether a person may be at risk of heart disease.
+## Objective
 
+The objective of this project is to analyze health-related data and build a Machine Learning model that can predict the likelihood of heart disease.
 
-Key Features:-
+This project was developed to gain practical experience in data preprocessing, model training, and evaluation using Python.
 
-->Patient Data Input: Collects essential medical parameters from users.
+## Features
 
-->Data Preprocessing: Cleans and transforms medical datasets for accurate predictions.
+- Data preprocessing and cleaning
+- Exploratory Data Analysis (EDA)
+- Machine Learning model training
+- Heart disease prediction
+- Model performance evaluation
 
-->Machine Learning Model: Uses algorithms such as Logistic Regression, Random Forest, or Decision Tree.
+## Tech Stack
 
-->Heart Disease Prediction: Classifies the prediction into potential risk or no detected risk.
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Scikit-learn
 
-->Result Visualization: Displays prediction results through an interactive dashboard.
+## Dataset
 
-->User-Friendly Interface: Provides a simple web interface for entering health information and viewing results.
+The project uses a heart disease dataset containing health-related attributes for model training and testing.
 
+## Model Used
+
+- Logistic Regression (Machine Learning Algorithm)
+
+Logistic Regression is used as a classification algorithm to predict the likelihood of heart disease based on patient health-related attributes.
+
+## How to Run?
+
+- Download or clone this repository.
+- Open the .ipynb notebook in Google Colab.
+- Upload the dataset if required.
+- Run the notebook cells sequentially.
+
+## Disclaimer
+
+This project is developed for educational purposes only and should not be used as a substitute for professional medical diagnosis.
+
+## Author
+
+Shatakshi Shaw
